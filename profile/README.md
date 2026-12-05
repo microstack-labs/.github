@@ -6,4 +6,4 @@ We design, build and maintain web platforms, backend services, blockchain networ
 
 Most of our work is for clients and lives in private repositories.
 
-🌐 [microstack.io](https://microstack.io) · 📫 [contact@microstack.io](mailto:contact@microstack.io)
+🌐 [microstack.io](https://microstack.io) · 📫 [andrepatta@microstack.io](mailto:andrepatta@microstack.io)
